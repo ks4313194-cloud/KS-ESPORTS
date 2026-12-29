@@ -28,8 +28,12 @@ public class MainActivity extends Activity {
         settings.setAllowFileAccess(true);
         settings.setLoadsImagesAutomatically(true);
 
-        webView.setWebViewClient(new WebViewClient());
-        webView.setWebChromeClient(new WebChromeClient());
+        webView.setWebViewClient(new WebViewClient() {
+    @Override
+    public boolean shouldOverrideUrlLoading(WebView view, String url) {
+        return false;
+    }
+});
 
         webView.loadUrl("file:///android_asset/index.html");
     }
