@@ -22,6 +22,7 @@ public class MainActivity extends Activity {
         settings.setDomStorageEnabled(true);
 
         webView.setWebViewClient(new WebViewClient());
+        webView.setWebChromeClient(new android.webkit.WebChromeClient());
 
         webView.loadUrl("file:///android_asset/index.html");
     }
