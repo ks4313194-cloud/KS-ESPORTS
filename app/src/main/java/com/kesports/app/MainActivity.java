@@ -33,7 +33,9 @@ public class MainActivity extends Activity {
     public boolean shouldOverrideUrlLoading(WebView view, String url) {
         return false;
     }
-});
+});     
+        webView.setFocusable(true);
+        webView.setFocusableInTouchMode(true);
 
         webView.loadUrl("file:///android_asset/index.html");
     }
