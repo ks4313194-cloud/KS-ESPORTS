@@ -26,6 +26,9 @@ jobs:
         with:
           packages: ''
 
+           - name: Accept SDK Licenses
+        run: yes | sdkmanager --licenses
+
       - name: Install SDK packages
         run: |
           sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
